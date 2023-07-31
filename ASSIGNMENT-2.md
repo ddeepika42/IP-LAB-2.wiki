@@ -32,7 +32,24 @@ b)Using tcpdump, get the information about the general incoming network traffic 
 address on specific interface.
 ![6 b](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/7e08feb1-145b-4194-8d28-0e078c3c8e6b)
 
-# 7) 2) a) Find the name and type of file
+# 7) 1) WIRESHARK
+Wireshark is a network protocol analyzer, or an application that captures packets from a network connection, such as from your computer to your home office or the internet. Packet is the name given to a discrete unit of data in a typical Ethernet network.
+![WIRESHARK](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/1ce9b8d4-f586-4024-9a30-731c12e0b7fd)
+a)Analyze the traffic file.
+ -Find the data transferred
+ ![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/d8145752-8ce5-4054-b75a-752f11d2e0fc)
+
+b) Source and Destination address 
+-Source 192.168.31.89
+-Destination 192.168.31.16
+![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/7902a85e-dfbc-479a-9a03-4b4a46477942)
+
+c) Data length (Bytes) and verify the checksum status on destination
+Data length : 8
+Checksum Status : good
+![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/5a8b6f28-9d49-4ef5-b3bc-2d409586de45)
+
+2) a) Find the name and type of file
 Name of the file : http://192.168.31.67/1.jpg
 Type of the file : image/jpeg\r\n
 
