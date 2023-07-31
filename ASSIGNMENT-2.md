@@ -24,6 +24,14 @@ b) ![arp 2](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/e0bdf6ab-a2f5
 c) ![arp 3](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/a0f3b21e-a586-41ed-9c33-3eed48d931a4)
 d) ![arp 4](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/38f4a893-e0a7-441a-aa6e-b972ea683e02)
 
+# 6) TCPDUMP
+a) Using tcpdump, get the information about the general incoming network traffic with domain
+names.
+![6 a](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/75257339-8766-4c18-a498-f893d3f36ff9)
+b)Using tcpdump, get the information about the general incoming network traffic with ip
+address on specific interface.
+![6 b](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/7e08feb1-145b-4194-8d28-0e078c3c8e6b)
+
 # 7) a) Find the name and type of file
 Name of the file : http://192.168.31.67/1.jpg
 Type of the file : image/jpeg\r\n
