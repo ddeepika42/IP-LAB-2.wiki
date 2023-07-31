@@ -3,14 +3,17 @@ ping is the primary TCP/IP command used to troubleshoot connectivity, reachabili
 a) b)![WhatsApp Image 2023-07-31 at 2 54 47 PM](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/420a4ea6-b020-4e07-be77-60e8279e95f8)
 
 c) ![PING](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/10448647-3197-40e2-a572-31461c50c266)
+
 # 2) TRACEROUTE USEFULNESS
--Running traceroute is helpful for figuring out the routing hops data has to go through, as well as response delays as it travels across nodes, which are what send the data toward its destination. Traceroute also enables you to locate points of failure.
+Running traceroute is helpful for figuring out the routing hops data has to go through, as well as response delays as it travels across nodes, which are what send the data toward its destination. Traceroute also enables you to locate points of failure.
 a) ![tracert](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/15cc82f5-9a48-465d-b945-dacb4825561b)
 b) ![tracert2](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/1bbb802a-42ba-4620-a96a-58ab7d2363f3)
+
 # 3) NETSTAT 
 a) ![netstat -r](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/f90450df-1271-414a-80c9-7c56fb8fe5ba)
 ![netstat-r](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/a1616ce7-e826-48cd-9a5c-c638ccc6f7ed)
 b) ![netstat -e](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/02db62d0-14e2-43b3-b778-5b2801d84583)
+
 # 4) NSLOOKUP
 Nslookup is the name of a program that lets users enter a host name and find out the corresponding IP address or domain name system (DNS) record. Users can also enter a command in nslookup to do a reverse DNS lookup and find the host name for a specified IP address.
 a) ![nsslookup 1](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/6e785fe0-6e0b-49d5-9be5-142032798ec5)
@@ -40,18 +43,18 @@ a)Analyze the traffic file.
  ![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/d8145752-8ce5-4054-b75a-752f11d2e0fc)
 
 b) Source and Destination address 
--Source 192.168.31.89
--Destination 192.168.31.16
+*Source 192.168.31.89
+*Destination 192.168.31.16
 ![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/7902a85e-dfbc-479a-9a03-4b4a46477942)
 
 c) Data length (Bytes) and verify the checksum status on destination
-Data length : 8
-Checksum Status : good
+*Data length : 8
+*Checksum Status : good
 ![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/5a8b6f28-9d49-4ef5-b3bc-2d409586de45)
 
 2) a) Find the name and type of file
-Name of the file : http://192.168.31.67/1.jpg
-Type of the file : image/jpeg\r\n
+*Name of the file : http://192.168.31.67/1.jpg
+*Type of the file : image/jpeg\r\n
 
 ![7 2 a](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/e5307083-c704-4070-abce-52b4cc4dfec9)
 ![7 2 a(2)](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/43c26097-061f-4c57-b202-40c27b2f683e)
@@ -62,8 +65,8 @@ c) b) Export that file from that web traffic, then analyze the file for any secr
 
  3) Sensitive information via call
 **CONVERSATION**
-*Hi customer support team 
- I would want to be as ... to clear this level. 
+Hi customer support team 
+I would want to be as ... to clear this level. 
 Could you help me with that .
 okay, Dont share this password with anyone. sure,
 L for Lazor
