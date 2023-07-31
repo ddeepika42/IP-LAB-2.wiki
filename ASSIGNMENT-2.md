@@ -24,6 +24,24 @@ b) ![arp 2](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/e0bdf6ab-a2f5
 c) ![arp 3](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/a0f3b21e-a586-41ed-9c33-3eed48d931a4)
 d) ![arp 4](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/38f4a893-e0a7-441a-aa6e-b972ea683e02)
 
+# 7) a) Find the name and type of file
+Name of the file : http://192.168.31.67/1.jpg
+Type of the file : image/jpeg\r\n
+![7 2 a](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/e5307083-c704-4070-abce-52b4cc4dfec9)
+![7 2 a(2)](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/43c26097-061f-4c57-b202-40c27b2f683e)
+c) b) Export that file from that web traffic, then analyze the file for any secret information.
+![7 2 b](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/995314eb-8a5a-4102-beb6-d9cc9cc2c5da)
+ 3) Sensitive information via call 
+*Hi customer support team , I would want to be as ... to clear this level. Could you help me with that .
+okay, Dont share this password with anyone. sure...
+![7 3](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/430a3092-adcb-4214-8068-91e02643f349)
+3) b) Find the call-ID when the status of the call is ringing.
+![7 3 b](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/db5c51e3-3ceb-44da-9721-bda21453fa97)
+
+
+
+
+
 
 
 
