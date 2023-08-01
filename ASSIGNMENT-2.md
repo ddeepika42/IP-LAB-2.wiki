@@ -61,7 +61,7 @@ c) Data length (Bytes) and verify the checksum status on destination
 
 c) b) Export that file from that web traffic, then analyze the file for any secret information.
 
-![7 2 b](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/995314eb-8a5a-4102-beb6-d9cc9cc2c5da)
+![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/d15b64cf-329c-4f13-82bc-713416acc427)
 
  3) Sensitive information via call
 **CONVERSATION**
