@@ -84,6 +84,18 @@ Alright thank you
 4) Bluetooth devices communications
 ![7 4](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/579824e4-0426-4092-8eef-b9735e4c401c)
 
+a)WPA HANDSHAKE
+![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/0e1da037-b44f-4ba9-bc4c-daf96f8496d1)
+![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/3382a5e2-43d1-4686-aa32-886925e6a9fe)
+
+b) GEO LOCATIONS ALL THE ENDPOINT OF WIRELESS DEVICES
+![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/3cc8c3cb-7e6d-4a65-9f80-bf0225f16f42)
+![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/43ab13e1-f255-4913-9a37-6eec7e988ffa)
+
+c)PROTOCOL LEVEL INFORMATION TRANSFER
+![image](https://github.com/ddeepika42/IP-LAB-2/assets/59677495/133ad9c8-b40f-4609-ae37-6642d536717a)
+
+
 
 
 
